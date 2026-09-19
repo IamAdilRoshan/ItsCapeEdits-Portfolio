@@ -1,3 +1,4 @@
+import { Analytics } from "@vercel/analytics/react";
 import { useState, useRef, useEffect, useCallback, Fragment } from "react"; // v4
 import showreelThumbImg from "@/imports/Showreel_2.png";
 import faviconSrc from "@/imports/Cape_bgRemoved_-1.png";
